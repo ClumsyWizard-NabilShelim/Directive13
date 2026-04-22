@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09a3820401a2d4f839ddedc9b94bc898, type: 3}
+  m_Name: CaptureEnding
+  m_EditorClassIdentifier: Assembly-CSharp::ConversationDataSO
+  <Dialogues>k__BackingField:
+  - Speaker: {fileID: 11400000, guid: 6ca0b857f0c8d4e3d8234f36f75f23b6, type: 2}
+    Dialogue: 'They came for you without warning. Branded a threat to the state,
+      you were taken by force. '
+  - Speaker: {fileID: 11400000, guid: 6ca0b857f0c8d4e3d8234f36f75f23b6, type: 2}
+    Dialogue: As the doors closed behind you, the light of the sun became a memory
+      you would never see again.

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c392316fc740432e98dcb973c87ac62, type: 3}
+  m_Name: Day 5
+  m_EditorClassIdentifier: Assembly-CSharp::AftermathSO
+  <CodeSentOutcomeNews>k__BackingField: 
+  <CodeSentOutcomeInternal>k__BackingField: '- False intelligence identified.
+
+    -
+    Appropriate countermeasures enacted.'
+  <CodeDiscardOutcomeInternal>k__BackingField: '- Target sites attacked.
+
+    - Received
+    intelligence confirmed false and intended to deceive.'
+  <RecordingCorrectlyJudgedOutcomeInternal>k__BackingField: '- Plot to seize strategic
+    checkpoints successfully thwarted.
+
+    - Suspected individuals detained by security
+    forces.'
+  <RecordingIncorrectlyJudgedOutcomeInternal>k__BackingField: '- Checkpoint lost.
+
+    -
+    Civilian and military casualties severe.'

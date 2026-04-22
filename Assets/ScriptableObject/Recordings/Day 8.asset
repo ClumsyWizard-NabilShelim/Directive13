@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 382293539695048d381c0f449334d1b9, type: 3}
+  m_Name: Day 8
+  m_EditorClassIdentifier: Assembly-CSharp::RecordingSO
+  <Recording>k__BackingField:
+  - Speaker: 0
+    Dialogue: We just need to cross.
+  - Speaker: 1
+    Dialogue: "They\u2019ll call us enemies."
+  - Speaker: 0
+    Dialogue: "We\u2019re not."
+  - Speaker: 1
+    Dialogue: "\u2026Doesn\u2019t matter."
+  <Speakers>k__BackingField:
+  - {fileID: 11400000, guid: 3394a35460ee849868da4b3166e716c4, type: 2}
+  - {fileID: 11400000, guid: eebdc7a76966948aea35ae2572a2c078, type: 2}
+  <CorrectVerdict>k__BackingField: 16

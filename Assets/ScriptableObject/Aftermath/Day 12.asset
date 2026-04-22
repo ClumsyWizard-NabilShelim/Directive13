@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c392316fc740432e98dcb973c87ac62, type: 3}
+  m_Name: Day 12
+  m_EditorClassIdentifier: Assembly-CSharp::AftermathSO
+  <CodeSentOutcomeNews>k__BackingField: 
+  <CodeSentOutcomeInternal>k__BackingField: '- Enemy civilian evacuation stopped
+
+    -
+    Enemy civilian males executed
+
+    - Enemy civilian women and children captured
+    and sent to labor camps'
+  <CodeDiscardOutcomeInternal>k__BackingField: '- Enemy civilians escaped in the
+    darkness of night
+
+    - Search party deployed'
+  <RecordingCorrectlyJudgedOutcomeInternal>k__BackingField: '- 90% land area cleared
+    of civilians and infrastructure
+
+    - Ground operations in full swing
+
+    -
+    Clearing out pockets of resistance'
+  <RecordingIncorrectlyJudgedOutcomeInternal>k__BackingField: '- 90% land area cleared
+    of civilians and infrastructure
+
+    - Ground operations in full swing
+
+    -
+    Clearing out pockets of resistance'

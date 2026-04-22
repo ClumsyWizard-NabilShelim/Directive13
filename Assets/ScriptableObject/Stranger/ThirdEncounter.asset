@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09a3820401a2d4f839ddedc9b94bc898, type: 3}
+  m_Name: ThirdEncounter
+  m_EditorClassIdentifier: Assembly-CSharp::ConversationDataSO
+  <Dialogues>k__BackingField:
+  - Speaker: {fileID: 11400000, guid: 31d267a7f7ea449d0a408888514c1cc6, type: 2}
+    Dialogue: You already know what this is.
+  - Speaker: {fileID: 11400000, guid: 31d267a7f7ea449d0a408888514c1cc6, type: 2}
+    Dialogue: "You\u2019ve seen enough."
+  - Speaker: {fileID: 11400000, guid: 31d267a7f7ea449d0a408888514c1cc6, type: 2}
+    Dialogue: "You have the power to stop it\u2026 or let it continue."
+  - Speaker: {fileID: 11400000, guid: 5c588467f5e214a6692adecef65b6bd3, type: 2}
+    Dialogue: "I\u2026 I don\u2019t\u2014"
+  - Speaker: {fileID: 11400000, guid: 31d267a7f7ea449d0a408888514c1cc6, type: 2}
+    Dialogue: Do what is right. Not what is easy.
+  - Speaker: {fileID: 11400000, guid: 31d267a7f7ea449d0a408888514c1cc6, type: 2}
+    Dialogue: Every war is paid for by those who never chose to fight. Remember...

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 382293539695048d381c0f449334d1b9, type: 3}
+  m_Name: Day 4
+  m_EditorClassIdentifier: Assembly-CSharp::RecordingSO
+  <Recording>k__BackingField:
+  - Speaker: 0
+    Dialogue: Big crowd tonight.
+  - Speaker: 1
+    Dialogue: Festival?
+  - Speaker: 0
+    Dialogue: "\u2026Something like that."
+  - Speaker: 1
+    Dialogue: "You don\u2019t sound sure."
+  - Speaker: 0
+    Dialogue: "I\u2019m not."
+  <Speakers>k__BackingField:
+  - {fileID: 11400000, guid: f417c0f5f62b14343bdb05b30fe3705a, type: 2}
+  - {fileID: 11400000, guid: f8069c9de85844dd383e88ecada506c0, type: 2}
+  <CorrectVerdict>k__BackingField: 16

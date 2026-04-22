@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c392316fc740432e98dcb973c87ac62, type: 3}
+  m_Name: Day 1
+  m_EditorClassIdentifier: Assembly-CSharp::AftermathSO
+  <CodeSentOutcomeNews>k__BackingField: Illegal weapons shipment intercepted by our
+    brave soldiers, preventing a potential threat before it could take hold.
+  <CodeSentOutcomeInternal>k__BackingField: '- Intelligence confirmed accurate.
+
+    -
+    Units mobilized in advance.
+
+    - No engagement required.'
+  <CodeDiscardOutcomeInternal>k__BackingField: '- Illegal weapons shipped into country
+
+    -
+    Search in progress'
+  <RecordingCorrectlyJudgedOutcomeInternal>k__BackingField: '- Subjects assessed
+    as non-hostile.
+
+    - No action taken.
+
+    - No threat observed.'
+  <RecordingIncorrectlyJudgedOutcomeInternal>k__BackingField: '- Incorrect arrest
+    executed.
+
+    - Food distribution disrupted.
+
+    - Minor civilian unrest recorded.'

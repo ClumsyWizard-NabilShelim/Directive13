@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c392316fc740432e98dcb973c87ac62, type: 3}
+  m_Name: Day 6
+  m_EditorClassIdentifier: Assembly-CSharp::AftermathSO
+  <CodeSentOutcomeNews>k__BackingField: Traitors within our ranks have been captured
+    and sent to reeducation camps. There is no cause for concern, as our security
+    forces continue to maintain order.
+  <CodeSentOutcomeInternal>k__BackingField: '- Suspected sleeper agents detained
+    and eliminated.'
+  <CodeDiscardOutcomeInternal>k__BackingField: 
+  <RecordingCorrectlyJudgedOutcomeInternal>k__BackingField: 
+  <RecordingIncorrectlyJudgedOutcomeInternal>k__BackingField: '- Mass gathering dispersed.
+
+    -
+    Multiple individuals detained as suspects.'

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09a3820401a2d4f839ddedc9b94bc898, type: 3}
+  m_Name: FirstEncounter
+  m_EditorClassIdentifier: Assembly-CSharp::ConversationDataSO
+  <Dialogues>k__BackingField:
+  - Speaker: {fileID: 11400000, guid: 31d267a7f7ea449d0a408888514c1cc6, type: 2}
+    Dialogue: Do you not see it?
+  - Speaker: {fileID: 11400000, guid: 5c588467f5e214a6692adecef65b6bd3, type: 2}
+    Dialogue: See what?
+  - Speaker: {fileID: 11400000, guid: 31d267a7f7ea449d0a408888514c1cc6, type: 2}
+    Dialogue: "The truth. It\u2019s right in front of you\u2026 and you choose not
+      to look."
+  - Speaker: {fileID: 11400000, guid: 5c588467f5e214a6692adecef65b6bd3, type: 2}
+    Dialogue: Who are you?
+  - Speaker: {fileID: 11400000, guid: 31d267a7f7ea449d0a408888514c1cc6, type: 2}
+    Dialogue: "\u2026Someone who already has."

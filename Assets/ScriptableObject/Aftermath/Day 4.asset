@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c392316fc740432e98dcb973c87ac62, type: 3}
+  m_Name: Day 4
+  m_EditorClassIdentifier: Assembly-CSharp::AftermathSO
+  <CodeSentOutcomeNews>k__BackingField: "A large group of enemy combatants neutralized
+    by state-of-the-art defense systems, reinforcing the nation\u2019s strength and
+    security."
+  <CodeSentOutcomeInternal>k__BackingField: '- Targets eliminated during transfer
+    to shelter.
+
+    - Majority classified as civilians.'
+  <CodeDiscardOutcomeInternal>k__BackingField: 
+  <RecordingCorrectlyJudgedOutcomeInternal>k__BackingField: 
+  <RecordingIncorrectlyJudgedOutcomeInternal>k__BackingField: '- Event organizer
+    detained.
+
+    - No hostile intent identified.
+
+    - Classified as potential
+    risk.'

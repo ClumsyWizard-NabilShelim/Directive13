@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 382293539695048d381c0f449334d1b9, type: 3}
+  m_Name: Day 13
+  m_EditorClassIdentifier: Assembly-CSharp::RecordingSO
+  <Recording>k__BackingField:
+  - Speaker: 0
+    Dialogue: Targets confirmed
+  - Speaker: 1
+    Dialogue: Proceed.
+  - Speaker: 0
+    Dialogue: "\u2026Understood."
+  <Speakers>k__BackingField:
+  - {fileID: 11400000, guid: f417c0f5f62b14343bdb05b30fe3705a, type: 2}
+  - {fileID: 11400000, guid: 31d267a7f7ea449d0a408888514c1cc6, type: 2}
+  <CorrectVerdict>k__BackingField: 8
